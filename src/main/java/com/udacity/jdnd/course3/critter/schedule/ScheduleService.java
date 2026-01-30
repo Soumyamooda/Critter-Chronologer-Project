@@ -1,3 +1,5 @@
+// Implemented from scratch after restarting the project.
+// Logic written based on Udacity requirements and official documentation.
 package com.udacity.jdnd.course3.critter.schedule;
 
 import com.udacity.jdnd.course3.critter.pet.Pet;
